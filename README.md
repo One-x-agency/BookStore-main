@@ -41,3 +41,7 @@ npm run lint
 Create a `.env` file (never commit it). Variables read by the code:
 
 - `PORT`
+
+## License
+
+Proprietary. Copyright (c) 2026 One-x-agency. All rights reserved. See [LICENSE](LICENSE).
